@@ -270,3 +270,7 @@ footer p {
     transform: scale(1.1);
     filter: drop-shadow(0 0 10px #007bff);
 }
+.lotify{
+    display: flex;
+    justify-content: center;
+}
